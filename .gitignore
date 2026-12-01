@@ -1,0 +1,8 @@
+# dataset is not uploaded (assignment rule)
+*.xlsx
+*.csv
+
+# jupyter / python
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
